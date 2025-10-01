@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - CodeCrush 2025</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particle Background -->
+    <div id="particles-js"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2><i class="fas fa-gamepad"></i> CodeCrush 2025</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="rules.html" class="nav-link">Rules</a>
+                </li>
+                <li class="nav-item">
+                    <a href="register.html" class="nav-link register-btn active">Register</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Register Header -->
+    <section class="register-header">
+        <div class="container">
+            <h1 class="page-title">
+                <i class="fas fa-user-plus"></i>
+                <span class="glow-text">Register Now</span>
+            </h1>
+            <p class="page-subtitle">Join the ultimate gaming hackathon experience!</p>
+            
+            <!-- Registration Stats -->
+            <div class="registration-stats">
+                <div class="stat-item">
+                    <span class="stat-number">250+</span>
+                    <span class="stat-label">Registered</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">50</span>
+                    <span class="stat-label">Spots Left</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">48hrs</span>
+                    <span class="stat-label">To Go</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form Section -->
+    <section class="register-form-section">
+        <div class="container">
+            <div class="register-content">
+                
+                <!-- Instructions -->
+                <div class="register-instructions">
+                    <h2><i class="fas fa-info-circle"></i> Registration Instructions</h2>
+                    <div class="instruction-grid">
+                        <div class="instruction-card">
+                            <div class="step-number">1</div>
+                            <h3>Fill the Form</h3>
+                            <p>Complete the Google Form with all required details including team information and project preferences.</p>
+                        </div>
+                        <div class="instruction-card">
+                            <div class="step-number">2</div>
+                            <h3>Team Formation</h3>
+                            <p>Form teams of 2-4 members. Individual participants will be helped with team matching.</p>
+                        </div>
+                        <div class="instruction-card">
+                            <div class="step-number">3</div>
+                            <h3>Confirmation</h3>
+                            <p>You'll receive a confirmation email with event details and next steps within 24 hours.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Google Form Embed -->
+                <div class="form-container">
+                    <div class="form-header">
+                        <h2><i class="fas fa-clipboard-list"></i> Registration Form</h2>
+                        <p>Please fill out all required fields carefully</p>
+                    </div>
+                    
+                    <!-- Placeholder for Google Form -->
+                    <div class="google-form-container">
+                        <div class="form-placeholder">
+                            <i class="fas fa-clipboard-list"></i>
+                            <h3>Google Form Integration</h3>
+                            <p>To integrate your Google Form:</p>
+                            <ol class="integration-steps">
+                                <li>Create your Google Form with the required fields</li>
+                                <li>Go to your Google Form and click "Send"</li>
+                                <li>Click the embed icon (&lt;/&gt;)</li>
+                                <li>Copy the iframe code</li>
+                                <li>Replace this placeholder with the iframe code</li>
+                            </ol>
+                            
+                            <!-- Sample iframe (replace with actual Google Form) -->
+                            <div class="sample-iframe">
+                                <!-- Replace this comment with your Google Form iframe -->
+                                <!-- 
+                                <iframe 
+                                    src="https://docs.google.com/forms/d/e/YOUR_FORM_ID/viewform?embedded=true" 
+                                    width="100%" 
+                                    height="800" 
+                                    frameborder="0" 
+                                    marginheight="0" 
+                                    marginwidth="0">
+                                    Loading…
+                                </iframe> 
+                                -->
+                                
+                                <!-- Demo form for testing -->
+                                <div class="demo-form">
+                                    <h4>Demo Registration Form</h4>
+                                    <p><strong>Note:</strong> This is a demo form. Replace with your actual Google Form.</p>
+                                    
+                                    <form class="sample-form">
+                                        <div class="form-group">
+                                            <label>Full Name *</label>
+                                            <input type="text" placeholder="Enter your full name" required>
+                                        </div>
+                                        
+                                        <div class="form-group">
+                                            <label>Email Address *</label>
+                                            <input type="email" placeholder="Enter your email" required>
+                                        </div>
+                                        
+                                        <div class="form-group">
+                                            <label>Phone Number *</label>
+                                            <input type="tel" placeholder="Enter your phone number" required>
+                                        </div>
+                                        
+                                        <div class="form-group">
+                                            <label>College/University *</label>
+                                            <input type="text" placeholder="Enter your institution name" required>
+                                        </div>
+                                        
+                                        <div class="form-group">
+                                            <label>Year of Study *</label>
+                                            <select required>
+                                                <option value="">Select Year</option>
+                                                <option value="1st">1st Year</option>
+                                                <option value="2nd">2nd Year</option>
+                                                <option value="3rd">3rd Year</option>
+                                                <option value="4th">4th Year</option>
+                                                <option value="graduate">Graduate</option>
+                                            </select>
+                                        </div>
+                                        
+                                        <div class="form-group">
+                                            <label>Programming Experience *</label>
+                                            <select required>
+                                                <option value="">Select Experience Level</option>
+                                                <option value="beginner">Beginner (0-1 years)</option>
+                                                <option value="intermediate">Intermediate (1-3 years)</option>
+                                                <option value="advanced">Advanced (3+ years)</option>
+                                            </select>
+                                        </div>
+                                        
+                                        <div class="form-group">
+                                            <label>Team Status *</label>
+                                            <div class="radio-group">
+                                                <label class="radio-option">
+                                                    <input type="radio" name="team_status" value="individual" required>
+                                                    <span>Individual (need team matching)</span>
+                                                </label>
+                                                <label class="radio-option">
+                                                    <input type="radio" name="team_status" value="partial" required>
+                                                    <span>Partial team (need more members)</span>
+                                                </label>
+                                                <label class="radio-option">
+                                                    <input type="radio" name="team_status" value="complete" required>
+                                                    <span>Complete team</span>
+                                                </label>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="form-group">
+                                            <label>Preferred Technology Stack</label>
+                                            <div class="checkbox-group">
+                                                <label class="checkbox-option">
+                                                    <input type="checkbox" value="web">
+                                                    <span>Web Development</span>
+                                                </label>
+                                                <label class="checkbox-option">
+                                                    <input type="checkbox" value="mobile">
+                                                    <span>Mobile Development</span>
+                                                </label>
+                                                <label class="checkbox-option">
+                                                    <input type="checkbox" value="ai">
+                                                    <span>AI/Machine Learning</span>
+                                                </label>
+                                                <label class="checkbox-option">
+                                                    <input type="checkbox" value="blockchain">
+                                                    <span>Blockchain</span>
+                                                </label>
+                                                <label class="checkbox-option">
+                                                    <input type="checkbox" value="iot">
+                                                    <span>IoT</span>
+                                                </label>
+                                                <label class="checkbox-option">
+                                                    <input type="checkbox" value="game">
+                                                    <span>Game Development</span>
+                                                </label>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="form-group">
+                                            <label>Dietary Restrictions</label>
+                                            <textarea placeholder="Any dietary restrictions or allergies?"></textarea>
+                                        </div>
+                                        
+                                        <div class="form-group">
+                                            <label class="checkbox-option agreement">
+                                                <input type="checkbox" required>
+                                                <span>I agree to the <a href="rules.html" target="_blank">rules and regulations</a> *</span>
+                                            </label>
+                                        </div>
+                                        
+                                        <div class="form-submit">
+                                            <button type="submit" class="btn btn-primary">
+                                                <i class="fas fa-paper-plane"></i> Submit Registration
+                                            </button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="quick-links">
+                    <h3><i class="fas fa-link"></i> Quick Links</h3>
+                    <div class="links-grid">
+                        <a href="rules.html" class="quick-link">
+                            <i class="fas fa-gavel"></i>
+                            <span>Rules & Regulations</span>
+                        </a>
+                        <a href="index.html#about" class="quick-link">
+                            <i class="fas fa-info-circle"></i>
+                            <span>Event Details</span>
+                        </a>
+                        <a href="mailto:codecrush2025@college.edu" class="quick-link">
+                            <i class="fas fa-envelope"></i>
+                            <span>Contact Support</span>
+                        </a>
+                        <a href="index.html" class="quick-link">
+                            <i class="fas fa-home"></i>
+                            <span>Back to Home</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- FAQ Section -->
+                <div class="faq-section">
+                    <h3><i class="fas fa-question-circle"></i> Registration FAQ</h3>
+                    <div class="faq-grid">
+                        <div class="faq-item">
+                            <h4>Can I register individually?</h4>
+                            <p>Yes! We'll help match you with other participants to form a team.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>Is there a registration fee?</h4>
+                            <p>No, registration is completely free! Just bring your laptop and enthusiasm.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>Can I change team details later?</h4>
+                            <p>Minor changes are allowed until 24 hours before the event. Contact us for assistance.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>What if I'm a beginner?</h4>
+                            <p>Perfect! We welcome all skill levels. Mentors will be available to help throughout the event.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-gamepad"></i> CodeCrush 2025</h3>
+                    <p>The ultimate gaming hackathon experience for students and developers.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="rules.html">Rules</a></li>
+                        <li><a href="register.html">Register</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-envelope"></i> codecrush2025@college.edu</p>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Your College Campus</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CodeCrush Hackathon. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
